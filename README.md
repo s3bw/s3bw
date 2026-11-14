@@ -1,12 +1,12 @@
+#### Get Shit Done
+
+- [Pernox](https://pernox.dev/)
+
 #### Play some games:
 
 - [Puzzle-Break.Com](https://puzzle-break.com/)
 - [Chess](https://s3bw.github.io/seafish/)
 - [Minesweeper](https://s3bw.github.io/minesweeper/)
-
-#### Get Shit Done
-
-- [Pernox](https://pernox.dev/)
 
 #### CLI Tools:
 
